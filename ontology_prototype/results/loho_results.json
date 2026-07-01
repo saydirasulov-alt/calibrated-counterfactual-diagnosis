@@ -1,0 +1,99 @@
+{
+  "protocol": "LOHO, 5 homes, unseen raw IDs, 200 controlled episodes, hierarchical (home+episode) bootstrap",
+  "caveat": "controlled fault injection, author-defined gold; NOT real faults; cross-home variation is identifier-level only",
+  "results": {
+    "raw-ID": {
+      "macroF1": 0.065,
+      "cause_acc": 0.0,
+      "intervention_acc": 0.0,
+      "cause_interv_pair_acc": 0.0,
+      "invalid_rate": 0.0,
+      "normal_fp": 0.0,
+      "abstention_acc_unobservable": 1.0,
+      "macroF1_hCI": [
+        0.047,
+        0.083
+      ]
+    },
+    "semantic-relation-free": {
+      "macroF1": 0.733,
+      "cause_acc": 0.0,
+      "intervention_acc": 0.722,
+      "cause_interv_pair_acc": 0.0,
+      "invalid_rate": 0.278,
+      "normal_fp": 1.0,
+      "abstention_acc_unobservable": 0.778,
+      "macroF1_hCI": [
+        0.705,
+        0.753
+      ]
+    },
+    "logistic": {
+      "macroF1": 1.0,
+      "cause_acc": 0.0,
+      "intervention_acc": 0.722,
+      "cause_interv_pair_acc": 0.0,
+      "invalid_rate": 0.278,
+      "normal_fp": 0.0,
+      "abstention_acc_unobservable": 1.0,
+      "macroF1_hCI": [
+        1.0,
+        1.0
+      ]
+    },
+    "random-forest": {
+      "macroF1": 1.0,
+      "cause_acc": 0.0,
+      "intervention_acc": 0.722,
+      "cause_interv_pair_acc": 0.0,
+      "invalid_rate": 0.278,
+      "normal_fp": 0.0,
+      "abstention_acc_unobservable": 1.0,
+      "macroF1_hCI": [
+        1.0,
+        1.0
+      ]
+    },
+    "gbt": {
+      "macroF1": 0.754,
+      "cause_acc": 0.0,
+      "intervention_acc": 0.722,
+      "cause_interv_pair_acc": 0.0,
+      "invalid_rate": 0.278,
+      "normal_fp": 0.0,
+      "abstention_acc_unobservable": 0.778,
+      "macroF1_hCI": [
+        0.723,
+        0.787
+      ]
+    },
+    "ontology-guided": {
+      "macroF1": 1.0,
+      "cause_acc": 1.0,
+      "intervention_acc": 1.0,
+      "cause_interv_pair_acc": 1.0,
+      "invalid_rate": 0.0,
+      "normal_fp": 0.0,
+      "abstention_acc_unobservable": 1.0,
+      "macroF1_hCI": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "per_home_macroF1": {
+    "hh101": 1.0,
+    "hh102": 1.0,
+    "hh103": 1.0,
+    "hh104": 0.8,
+    "hh105": 0.8
+  },
+  "shuffled_cause_consistent_coverage_24perms": {
+    "min": 0.0,
+    "mean": 0.361,
+    "median": 0.3333333333333333,
+    "max": 1.0,
+    "p_value_ge_ontology": 0.083,
+    "n_perms": 24
+  }
+}

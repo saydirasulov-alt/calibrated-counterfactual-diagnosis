@@ -1,0 +1,7 @@
+home_id,raw_sensor_id,sensor_type,room,observed_property,confidence,mapping_source
+hh103,PIR_K,MotionSensor,Kitchen,Occupancy,0.95,rule_based
+hh103,door01,DoorSensor,LivingRoom,DoorOpen,0.95,rule_based
+hh103,temp_lr,TemperatureSensor,LivingRoom,TemperatureDelta,0.95,rule_based
+hh103,win_a,Window,LivingRoom,Window,0.95,rule_based
+hh103,opmode,ModeController,Home,Mode,0.95,rule_based
+hh103,ndoor,DoorSensor,Entry,NightDoor,0.95,rule_based

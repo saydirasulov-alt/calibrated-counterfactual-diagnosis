@@ -1,0 +1,23 @@
+{
+  "dataset": "HomeC (UMass Smart*)",
+  "n_episodes": 1680,
+  "n_days": 5.8,
+  "leakage_permitting": {
+    "name": "Leakage-permitting (naive)",
+    "f1": 0.991,
+    "ci_low": 0.978,
+    "ci_high": 1.0,
+    "brier": 0.002,
+    "bss": 0.982
+  },
+  "leakage_controlled": {
+    "name": "Leakage-controlled (honest)",
+    "f1": 0.656,
+    "ci_low": 0.438,
+    "ci_high": 0.778,
+    "brier": 0.07,
+    "bss": 0.384
+  },
+  "leakage_premium_f1": 0.335,
+  "retention_pct": 66.2
+}

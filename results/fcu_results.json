@@ -1,0 +1,106 @@
+{
+  "dataset": "LBNL FDD FCU (HVACSIM+ simulation, ground-truth labels)",
+  "n_classes": 7,
+  "classes": [
+    "AirflowRestriction",
+    "DamperStuck",
+    "FaultFree",
+    "Fouling",
+    "SensorBias",
+    "ValveLeak",
+    "ValveStuck"
+  ],
+  "protocol": "temporal 70/30 split per scenario (leakage-controlled), 30-min resolution, 1 year",
+  "n_train_balanced": 35000,
+  "n_test": 78840,
+  "n_features": 36,
+  "results": {
+    "GBT (ours, gradient-boosted trees)": {
+      "macro_f1": 0.84,
+      "accuracy": 0.861,
+      "brier": 0.182,
+      "ece": 0.019,
+      "per_class_f1": {
+        "AirflowRestriction": 0.738,
+        "DamperStuck": 0.886,
+        "FaultFree": 0.817,
+        "Fouling": 0.644,
+        "SensorBias": 0.998,
+        "ValveLeak": 1.0,
+        "ValveStuck": 0.797
+      }
+    },
+    "RandomForest": {
+      "macro_f1": 0.825,
+      "accuracy": 0.829,
+      "brier": 0.316,
+      "ece": 0.183,
+      "per_class_f1": {
+        "AirflowRestriction": 0.696,
+        "DamperStuck": 0.889,
+        "FaultFree": 0.83,
+        "Fouling": 0.623,
+        "SensorBias": 0.929,
+        "ValveLeak": 0.999,
+        "ValveStuck": 0.806
+      }
+    },
+    "LogisticRegression": {
+      "macro_f1": 0.545,
+      "accuracy": 0.535,
+      "brier": 0.504,
+      "ece": 0.043,
+      "per_class_f1": {
+        "AirflowRestriction": 0.513,
+        "DamperStuck": 0.822,
+        "FaultFree": 0.179,
+        "Fouling": 0.267,
+        "SensorBias": 0.309,
+        "ValveLeak": 0.998,
+        "ValveStuck": 0.729
+      }
+    }
+  },
+  "reliability_GBT": [
+    [
+      0.2852,
+      0.338,
+      71
+    ],
+    [
+      0.3649,
+      0.3491,
+      1968
+    ],
+    [
+      0.4532,
+      0.4333,
+      4960
+    ],
+    [
+      0.5487,
+      0.4936,
+      5346
+    ],
+    [
+      0.6476,
+      0.537,
+      4093
+    ],
+    [
+      0.7499,
+      0.6711,
+      3576
+    ],
+    [
+      0.8513,
+      0.814,
+      3947
+    ],
+    [
+      0.9934,
+      0.9945,
+      54879
+    ]
+  ]
+}

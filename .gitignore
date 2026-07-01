@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+.venv/
+venv/
+env/
+# raw third-party datasets must not be committed
+/tmp/
+data/raw/
+*.h5

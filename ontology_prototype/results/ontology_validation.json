@@ -1,0 +1,14 @@
+{
+  "ontology": "ontology/causal_home_ontology.ttl",
+  "version": "0.3.0",
+  "consistent": true,
+  "classes": 32,
+  "object_properties": 13,
+  "individuals": 41,
+  "unsatisfiable_classes": 0,
+  "disjointness_violations": [],
+  "property_disjointness_violations": [],
+  "inferred_subclass_axioms": 142,
+  "shacl_conforms": true,
+  "shacl_violations": 0
+}

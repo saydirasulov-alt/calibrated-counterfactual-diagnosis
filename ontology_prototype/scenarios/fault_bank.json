@@ -1,0 +1,4847 @@
+{
+  "gold_intervention_map": {
+    "CoolingLossI": [
+      "CloseWindowI",
+      "RaiseSetpointI"
+    ],
+    "SensorDegradationI": [
+      "InvalidateSensorI"
+    ],
+    "OccupancyModeConflictI": [
+      "CorrectOccupancyModeI"
+    ],
+    "AbnormalDoorEventI": []
+  },
+  "episodes": [
+    {
+      "home": "hh101",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "W004",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "W004",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.71,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "W004",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "W004",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "W004",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.92,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "W004",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.9,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "C005",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.97,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "C005",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "C005",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "C005",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.71,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "C005",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "C005",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.85,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.71,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.88,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ],
+        [
+          "MD006",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.94,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ],
+        [
+          "MD006",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.7,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ],
+        [
+          "MD006",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.94,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ],
+        [
+          "MD006",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.91,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ],
+        [
+          "MD006",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.8,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ],
+        [
+          "MD006",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.75,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "door",
+      "raw_events": [
+        [
+          "D002",
+          "open"
+        ],
+        [
+          "ND007",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.99,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "door",
+      "raw_events": [
+        [
+          "D002",
+          "open"
+        ],
+        [
+          "ND007",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.8,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "door",
+      "raw_events": [
+        [
+          "D002",
+          "open"
+        ],
+        [
+          "ND007",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "door",
+      "raw_events": [
+        [
+          "D002",
+          "open"
+        ],
+        [
+          "ND007",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "door",
+      "raw_events": [
+        [
+          "D002",
+          "open"
+        ],
+        [
+          "ND007",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.95,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "door",
+      "raw_events": [
+        [
+          "D002",
+          "open"
+        ],
+        [
+          "ND007",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.88,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.94,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.92,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.99,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.81,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M001",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.87,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.95,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.87,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.91,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh101",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T003",
+          "high"
+        ],
+        [
+          "M001",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.71,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.79,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.72,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "COOL_A",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "COOL_A",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.81,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "COOL_A",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.81,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "COOL_A",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "COOL_A",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "COOL_A",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.98,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.88,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.75,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.92,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.75,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.81,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ],
+        [
+          "MODE_2",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 1.0,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ],
+        [
+          "MODE_2",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ],
+        [
+          "MODE_2",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.87,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ],
+        [
+          "MODE_2",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.91,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ],
+        [
+          "MODE_2",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.95,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ],
+        [
+          "MODE_2",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.93,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "door",
+      "raw_events": [
+        [
+          "DR_7",
+          "open"
+        ],
+        [
+          "ND_X",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "door",
+      "raw_events": [
+        [
+          "DR_7",
+          "open"
+        ],
+        [
+          "ND_X",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.71,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "door",
+      "raw_events": [
+        [
+          "DR_7",
+          "open"
+        ],
+        [
+          "ND_X",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.79,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "door",
+      "raw_events": [
+        [
+          "DR_7",
+          "open"
+        ],
+        [
+          "ND_X",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "door",
+      "raw_events": [
+        [
+          "DR_7",
+          "open"
+        ],
+        [
+          "ND_X",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "door",
+      "raw_events": [
+        [
+          "DR_7",
+          "open"
+        ],
+        [
+          "ND_X",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.98,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.79,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.9,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.82,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.97,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "M014",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.84,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.87,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.88,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh102",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "TMP2",
+          "high"
+        ],
+        [
+          "M014",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.97,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "win_a",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.82,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "win_a",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "win_a",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 1.0,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "win_a",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.85,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "win_a",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "win_a",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.71,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.94,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.72,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ]
+      ],
+      "mapping_confidence": 0.81,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "CoolingLossI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 1.0,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.99,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.7,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.92,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ],
+        [
+          "opmode",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.9,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ],
+        [
+          "opmode",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ],
+        [
+          "opmode",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ],
+        [
+          "opmode",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ],
+        [
+          "opmode",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ],
+        [
+          "opmode",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "door",
+      "raw_events": [
+        [
+          "door01",
+          "open"
+        ],
+        [
+          "ndoor",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.84,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "door",
+      "raw_events": [
+        [
+          "door01",
+          "open"
+        ],
+        [
+          "ndoor",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.99,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "door",
+      "raw_events": [
+        [
+          "door01",
+          "open"
+        ],
+        [
+          "ndoor",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "door",
+      "raw_events": [
+        [
+          "door01",
+          "open"
+        ],
+        [
+          "ndoor",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "door",
+      "raw_events": [
+        [
+          "door01",
+          "open"
+        ],
+        [
+          "ndoor",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.85,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "door",
+      "raw_events": [
+        [
+          "door01",
+          "open"
+        ],
+        [
+          "ndoor",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.75,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": "AbnormalDoorEventI",
+        "observable": true,
+        "causes": [
+          "NightDoorOpenI"
+        ],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.97,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.79,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.88,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_K",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.75,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.93,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.93,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.7,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh103",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "temp_lr",
+          "high"
+        ],
+        [
+          "PIR_K",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.8,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "wnd7",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.71,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "wnd7",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.98,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "wnd7",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "wnd7",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.95,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "wnd7",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.79,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "wnd7",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.72,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "cl_2",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "cl_2",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.98,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "cl_2",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "cl_2",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.85,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "cl_2",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.72,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "cl_2",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.93,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.93,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.74,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.84,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ],
+        [
+          "md_9",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ],
+        [
+          "md_9",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ],
+        [
+          "md_9",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ],
+        [
+          "md_9",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.92,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ],
+        [
+          "md_9",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ],
+        [
+          "md_9",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.79,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "door",
+      "raw_events": [
+        [
+          "dsen9",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 1.0,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "door",
+      "raw_events": [
+        [
+          "dsen9",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "door",
+      "raw_events": [
+        [
+          "dsen9",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "door",
+      "raw_events": [
+        [
+          "dsen9",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.86,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "door",
+      "raw_events": [
+        [
+          "dsen9",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.74,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "door",
+      "raw_events": [
+        [
+          "dsen9",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.8,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.88,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.72,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "mo_22",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.89,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.97,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.72,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh104",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "th_03",
+          "high"
+        ],
+        [
+          "mo_22",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.9,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "W_88",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "W_88",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.74,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "W_88",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.98,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "W_88",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.87,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "W_88",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.84,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_window",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "W_88",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.94,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "OpenWindowCauseI"
+        ],
+        "interventions": [
+          "CloseWindowI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "COOL_B",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.94,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "COOL_B",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "COOL_B",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "COOL_B",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "COOL_B",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "cooling_demand",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "COOL_B",
+          "active"
+        ]
+      ],
+      "mapping_confidence": 0.84,
+      "gold": {
+        "decision": "act",
+        "abnormality": "CoolingLossI",
+        "observable": true,
+        "causes": [
+          "ExcessiveCoolingDemandI"
+        ],
+        "interventions": [
+          "RaiseSetpointI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.92,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.9,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 1.0,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.73,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.82,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "degradation",
+      "raw_events": [
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.8,
+      "gold": {
+        "decision": "act",
+        "abnormality": "SensorDegradationI",
+        "observable": true,
+        "causes": [
+          "DegradedSensorI"
+        ],
+        "interventions": [
+          "InvalidateSensorI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ],
+        [
+          "MODE_5",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ],
+        [
+          "MODE_5",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ],
+        [
+          "MODE_5",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ],
+        [
+          "MODE_5",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ],
+        [
+          "MODE_5",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "occupancy",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ],
+        [
+          "MODE_5",
+          "away"
+        ]
+      ],
+      "mapping_confidence": 0.78,
+      "gold": {
+        "decision": "act",
+        "abnormality": "OccupancyModeConflictI",
+        "observable": true,
+        "causes": [
+          "AwayMotionI"
+        ],
+        "interventions": [
+          "CorrectOccupancyModeI"
+        ]
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "door",
+      "raw_events": [
+        [
+          "ND5",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.77,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "door",
+      "raw_events": [
+        [
+          "ND5",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.98,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "door",
+      "raw_events": [
+        [
+          "ND5",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.83,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "door",
+      "raw_events": [
+        [
+          "ND5",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.96,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "door",
+      "raw_events": [
+        [
+          "ND5",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.87,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "door",
+      "raw_events": [
+        [
+          "ND5",
+          "open"
+        ]
+      ],
+      "mapping_confidence": 0.72,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "true_fault": "AbnormalDoorEventI",
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "insufficient instrumentation"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 1.0,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.95,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.99,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.98,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.95,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "normal",
+      "raw_events": [
+        [
+          "PIR_07",
+          "present"
+        ]
+      ],
+      "mapping_confidence": 0.75,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": true,
+        "causes": [],
+        "interventions": []
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.85,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.76,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.82,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.72,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 0.81,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    },
+    {
+      "home": "hh105",
+      "kind": "ambiguous",
+      "raw_events": [
+        [
+          "T_88",
+          "high"
+        ],
+        [
+          "PIR_07",
+          "burst"
+        ]
+      ],
+      "mapping_confidence": 1.0,
+      "gold": {
+        "decision": "abstain",
+        "abnormality": null,
+        "observable": false,
+        "causes": [],
+        "interventions": [],
+        "reason": "ambiguous"
+      }
+    }
+  ]
+}

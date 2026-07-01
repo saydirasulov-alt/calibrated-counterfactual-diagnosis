@@ -1,0 +1,115 @@
+@prefix chfd: <https://w3id.org/chfd#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix saref: <https://saref.etsi.org/core/> .
+
+chfd: a owl:Ontology ; owl:versionInfo "0.3.0" ; owl:versionIRI <https://w3id.org/chfd/0.3.0> ;
+    dcterms:title "Causal Home Fault-Diagnosis Ontology (CHFD)" ;
+    rdfs:comment "Diagnosis-oriented extension that aligns to SOSA/Brick/SAREF via rdfs:subClassOf and adds abnormality patterns, diagnostic causal relations, and ontology-encoded intervention admissibility (targetsCause + requiresEvidence)." .
+
+# ---- core classes (ALIGNED to SOSA/Brick/SAREF) ----
+chfd:Home a owl:Class ; rdfs:subClassOf brick:Location .
+chfd:Room a owl:Class ; rdfs:subClassOf brick:Location .
+chfd:Sensor a owl:Class ; rdfs:subClassOf sosa:Sensor .
+chfd:Device a owl:Class ; rdfs:subClassOf saref:Device .
+chfd:Observation a owl:Class ; rdfs:subClassOf sosa:Observation .
+chfd:DeviceState a owl:Class ; rdfs:subClassOf saref:State .
+chfd:Evidence a owl:Class ; rdfs:comment "Anything assertable as active evidence (Observation or DeviceState)." .
+chfd:Observation rdfs:subClassOf chfd:Evidence . chfd:DeviceState rdfs:subClassOf chfd:Evidence .
+chfd:UserState a owl:Class . chfd:OperationMode a owl:Class ; rdfs:subClassOf chfd:DeviceState .
+chfd:Abnormality a owl:Class . chfd:Cause a owl:Class . chfd:Intervention a owl:Class .
+chfd:Abnormality owl:disjointWith chfd:Cause , chfd:Intervention , chfd:Sensor .
+chfd:Intervention owl:disjointWith chfd:Cause , chfd:Sensor .
+
+chfd:MotionSensor a owl:Class ; rdfs:subClassOf chfd:Sensor , sosa:Sensor .
+chfd:DoorSensor a owl:Class ; rdfs:subClassOf chfd:Sensor .
+chfd:TemperatureSensor a owl:Class ; rdfs:subClassOf chfd:Sensor .
+chfd:LightSensor a owl:Class ; rdfs:subClassOf chfd:Sensor .
+chfd:ApplianceSensor a owl:Class ; rdfs:subClassOf chfd:Sensor .
+chfd:HVACDevice a owl:Class ; rdfs:subClassOf chfd:Device , saref:Device .
+chfd:Window a owl:Class ; rdfs:subClassOf chfd:Device .
+
+chfd:CoolingLoss a owl:Class ; rdfs:subClassOf chfd:Abnormality .
+chfd:AbnormalDoorEvent a owl:Class ; rdfs:subClassOf chfd:Abnormality .
+chfd:SensorDegradation a owl:Class ; rdfs:subClassOf chfd:Abnormality .
+chfd:OccupancyModeConflict a owl:Class ; rdfs:subClassOf chfd:Abnormality .
+
+chfd:OpenWindowCause a owl:Class ; rdfs:subClassOf chfd:Cause .
+chfd:ExcessiveCoolingDemand a owl:Class ; rdfs:subClassOf chfd:Cause .
+chfd:DegradedSensor a owl:Class ; rdfs:subClassOf chfd:Cause .
+chfd:NightDoorOpen a owl:Class ; rdfs:subClassOf chfd:Cause .
+chfd:AwayMotion a owl:Class ; rdfs:subClassOf chfd:Cause .
+
+chfd:CloseWindow a owl:Class ; rdfs:subClassOf chfd:Intervention .
+chfd:RaiseSetpoint a owl:Class ; rdfs:subClassOf chfd:Intervention .
+chfd:InvalidateSensor a owl:Class ; rdfs:subClassOf chfd:Intervention .
+chfd:CorrectOccupancyMode a owl:Class ; rdfs:subClassOf chfd:Intervention .
+
+# ---- object properties ----
+chfd:locatedIn a owl:ObjectProperty ; rdfs:domain chfd:Sensor ; rdfs:range chfd:Room .
+chfd:deployedIn a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:domain chfd:Sensor ; rdfs:range chfd:Home .
+chfd:observes a owl:ObjectProperty ; rdfs:domain chfd:Sensor ; rdfs:range chfd:Observation .
+chfd:hasState a owl:ObjectProperty ; rdfs:domain chfd:Device ; rdfs:range chfd:DeviceState .
+chfd:causes a owl:ObjectProperty ; rdfs:domain chfd:Cause ; rdfs:range chfd:Abnormality .
+chfd:enables a owl:ObjectProperty ; rdfs:range chfd:Abnormality .
+chfd:indicates a owl:ObjectProperty ; rdfs:domain chfd:Observation ; rdfs:range chfd:Abnormality .
+chfd:prevents a owl:ObjectProperty ; rdfs:domain chfd:Intervention ; rdfs:range chfd:Abnormality .
+chfd:hasRecommendedIntervention a owl:ObjectProperty ; rdfs:domain chfd:Abnormality ; rdfs:range chfd:Intervention .
+chfd:targetsCause a owl:ObjectProperty ; rdfs:domain chfd:Intervention ; rdfs:range chfd:Cause .
+chfd:requiresContext a owl:ObjectProperty ; rdfs:domain chfd:Abnormality ; rdfs:range chfd:Evidence ;
+    rdfs:comment "Mandatory co-evidence: an abnormality is only diagnosed if ALL its requiresContext evidence is active." .
+chfd:supportsCause a owl:ObjectProperty ; rdfs:range chfd:Cause ; rdfs:comment "Evidence that supports a SPECIFIC cause (enables cause-specific ranking)." .
+chfd:requiresEvidence a owl:ObjectProperty ; rdfs:domain chfd:Intervention ; rdfs:range chfd:Evidence ;
+    rdfs:comment "Ontology-encoded admissibility precondition: an intervention is admissible only if its required evidence is active." .
+chfd:causes owl:propertyDisjointWith chfd:prevents .
+
+# ---- instances (worked deployment) ----
+chfd:hh101 a chfd:Home . chfd:Kitchen a chfd:Room . chfd:LivingRoom a chfd:Room .
+# evidence individuals (observations + states)
+chfd:OccupancyObs a chfd:Observation . chfd:DoorOpenObs a chfd:Observation .
+chfd:TempDeltaObs a chfd:Observation . chfd:BurstObs a chfd:Observation .
+chfd:WindowOpenState a chfd:DeviceState . chfd:CoolingActiveState a chfd:DeviceState .
+chfd:AwayModeState a chfd:OperationMode . chfd:NightDoorState a chfd:DeviceState .
+# sensor deployment individuals (hh101)
+chfd:M001 a chfd:MotionSensor ; chfd:deployedIn chfd:hh101 ; chfd:locatedIn chfd:Kitchen ; chfd:observes chfd:OccupancyObs .
+chfd:D002 a chfd:DoorSensor ; chfd:deployedIn chfd:hh101 ; chfd:locatedIn chfd:LivingRoom ; chfd:observes chfd:DoorOpenObs .
+chfd:T003 a chfd:TemperatureSensor ; chfd:deployedIn chfd:hh101 ; chfd:locatedIn chfd:LivingRoom ; chfd:observes chfd:TempDeltaObs .
+
+
+# causal backbone
+chfd:OpenWindowCauseI a chfd:OpenWindowCause ; chfd:causes chfd:CoolingLossI .
+chfd:ExcessiveCoolingDemandI a chfd:ExcessiveCoolingDemand ; chfd:causes chfd:CoolingLossI .
+chfd:DegradedSensorI a chfd:DegradedSensor ; chfd:causes chfd:SensorDegradationI .
+chfd:NightDoorOpenI a chfd:NightDoorOpen ; chfd:causes chfd:AbnormalDoorEventI .
+chfd:AwayMotionI a chfd:AwayMotion ; chfd:causes chfd:OccupancyModeConflictI .
+chfd:CoolingLossI a chfd:CoolingLoss . chfd:SensorDegradationI a chfd:SensorDegradation .
+chfd:AbnormalDoorEventI a chfd:AbnormalDoorEvent . chfd:OccupancyModeConflictI a chfd:OccupancyModeConflict .
+
+# enabling + indicating evidence (drives diagnosis)
+chfd:WindowOpenState chfd:enables chfd:CoolingLossI .
+chfd:WindowOpenState chfd:supportsCause chfd:OpenWindowCauseI .
+chfd:CoolingActiveState chfd:supportsCause chfd:ExcessiveCoolingDemandI .
+chfd:CoolingActiveState chfd:enables chfd:CoolingLossI .
+chfd:TempDeltaObs chfd:indicates chfd:CoolingLossI .
+chfd:BurstObs chfd:indicates chfd:SensorDegradationI .
+chfd:DoorOpenObs chfd:indicates chfd:AbnormalDoorEventI .
+chfd:NightDoorState chfd:enables chfd:AbnormalDoorEventI .
+chfd:OccupancyObs chfd:indicates chfd:OccupancyModeConflictI .
+chfd:AwayModeState chfd:enables chfd:OccupancyModeConflictI .
+chfd:OccupancyModeConflictI chfd:requiresContext chfd:AwayModeState .
+# AbnormalDoorEvent requires night context
+chfd:AbnormalDoorEventI chfd:requiresContext chfd:NightDoorState .
+
+# interventions: prevents + targetsCause + requiresEvidence (admissibility encoded in ontology)
+chfd:CloseWindowI a chfd:CloseWindow ; chfd:prevents chfd:CoolingLossI ;
+    chfd:targetsCause chfd:OpenWindowCauseI ; chfd:requiresEvidence chfd:WindowOpenState .
+chfd:RaiseSetpointI a chfd:RaiseSetpoint ; chfd:prevents chfd:CoolingLossI ;
+    chfd:targetsCause chfd:ExcessiveCoolingDemandI ; chfd:requiresEvidence chfd:CoolingActiveState .
+chfd:InvalidateSensorI a chfd:InvalidateSensor ; chfd:prevents chfd:SensorDegradationI ;
+    chfd:targetsCause chfd:DegradedSensorI ; chfd:requiresEvidence chfd:BurstObs .
+chfd:CorrectOccupancyModeI a chfd:CorrectOccupancyMode ; chfd:prevents chfd:OccupancyModeConflictI ;
+    chfd:targetsCause chfd:AwayMotionI ; chfd:requiresEvidence chfd:AwayModeState .

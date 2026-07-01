@@ -1,0 +1,10 @@
+key,value,evidence
+Occupancy,present,OccupancyObs
+Occupancy,burst,BurstObs
+DoorOpen,open,DoorOpenObs
+TemperatureDelta,high,TempDeltaObs
+TemperatureDelta,burst,BurstObs
+Window,open,WindowOpenState
+Cooling,active,CoolingActiveState
+Mode,away,AwayModeState
+NightDoor,open,NightDoorState

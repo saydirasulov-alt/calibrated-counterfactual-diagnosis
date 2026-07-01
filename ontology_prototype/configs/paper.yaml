@@ -1,0 +1,5 @@
+ontology: ontology/causal_home_ontology.ttl
+shapes: ontology/causal_home_shapes.ttl
+scenarios: scenarios/scenarios.json
+seed: 42
+version: "0.3.0"

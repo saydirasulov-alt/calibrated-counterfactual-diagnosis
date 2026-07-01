@@ -1,0 +1,12 @@
+\begin{tabular}{lccccc}
+\toprule
+Model & Unseen-home macro-F1 [95\% hCI] & Cause acc. & Interv.\ acc. & Cause--interv pair & Normal FP \\
+\midrule
+raw-ID & 0.065 [0.047, 0.083] & 0.0 & 0.0 & 0.0 & 0.0 \\
+semantic-relation-free & 0.733 [0.705, 0.753] & 0.0 & 0.722 & 0.0 & 1.0 \\
+logistic & 1.0 [1.0, 1.0] & 0.0 & 0.722 & 0.0 & 0.0 \\
+random-forest & 1.0 [1.0, 1.0] & 0.0 & 0.722 & 0.0 & 0.0 \\
+gbt & 0.754 [0.723, 0.787] & 0.0 & 0.722 & 0.0 & 0.0 \\
+ontology-guided & 1.0 [1.0, 1.0] & 1.0 & 1.0 & 1.0 & 0.0 \\
+\bottomrule
+\end{tabular}

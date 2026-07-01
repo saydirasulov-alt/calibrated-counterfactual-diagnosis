@@ -1,0 +1,153 @@
+{
+  "total": 14,
+  "passed": 14,
+  "failed": 0,
+  "questions": [
+    {
+      "question": "Which causes lead to CoolingLoss?",
+      "sparql": "SELECT ?c WHERE { ?c chfd:causes chfd:CoolingLossI }",
+      "expected": [
+        "ExcessiveCoolingDemandI",
+        "OpenWindowCauseI"
+      ],
+      "actual": [
+        "ExcessiveCoolingDemandI",
+        "OpenWindowCauseI"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Which interventions prevent CoolingLoss?",
+      "sparql": "SELECT ?i WHERE { ?i chfd:prevents chfd:CoolingLossI }",
+      "expected": [
+        "CloseWindowI",
+        "RaiseSetpointI"
+      ],
+      "actual": [
+        "CloseWindowI",
+        "RaiseSetpointI"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Which cause does CloseWindow target?",
+      "sparql": "SELECT ?c WHERE { chfd:CloseWindowI chfd:targetsCause ?c }",
+      "expected": [
+        "OpenWindowCauseI"
+      ],
+      "actual": [
+        "OpenWindowCauseI"
+      ],
+      "pass": true
+    },
+    {
+      "question": "What evidence does CloseWindow require?",
+      "sparql": "SELECT ?e WHERE { chfd:CloseWindowI chfd:requiresEvidence ?e }",
+      "expected": [
+        "WindowOpenState"
+      ],
+      "actual": [
+        "WindowOpenState"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Which observations indicate SensorDegradation?",
+      "sparql": "SELECT ?o WHERE { ?o chfd:indicates chfd:SensorDegradationI }",
+      "expected": [
+        "BurstObs"
+      ],
+      "actual": [
+        "BurstObs"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Which evidence supports the OpenWindow cause specifically?",
+      "sparql": "SELECT ?e WHERE { ?e chfd:supportsCause chfd:OpenWindowCauseI }",
+      "expected": [
+        "WindowOpenState"
+      ],
+      "actual": [
+        "WindowOpenState"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Which conditions enable CoolingLoss?",
+      "sparql": "SELECT ?e WHERE { ?e chfd:enables chfd:CoolingLossI }",
+      "expected": [
+        "CoolingActiveState",
+        "WindowOpenState"
+      ],
+      "actual": [
+        "CoolingActiveState",
+        "WindowOpenState"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Which sensors observe occupancy in hh101?",
+      "sparql": "SELECT ?s WHERE { ?s chfd:deployedIn chfd:hh101 ; chfd:observes chfd:OccupancyObs }",
+      "expected": [
+        "M001"
+      ],
+      "actual": [
+        "M001"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Which room is D002 in?",
+      "sparql": "SELECT ?r WHERE { chfd:D002 chfd:locatedIn ?r }",
+      "expected": [
+        "LivingRoom"
+      ],
+      "actual": [
+        "LivingRoom"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Which CHFD sensor classes align to sosa:Sensor?",
+      "sparql": "SELECT ?c WHERE { ?c rdfs:subClassOf sosa:Sensor }",
+      "expected": [
+        "MotionSensor",
+        "Sensor"
+      ],
+      "actual": [
+        "MotionSensor",
+        "Sensor"
+      ],
+      "pass": true
+    },
+    {
+      "question": "NEG: any intervention that both causes and prevents the same abnormality?",
+      "sparql": "SELECT ?i WHERE { ?i chfd:prevents ?a . ?i chfd:causes ?a }",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "question": "NEG: does CloseWindow target a cause of SensorDegradation? (must be empty)",
+      "sparql": "SELECT ?c WHERE { chfd:CloseWindowI chfd:targetsCause ?c . ?c chfd:causes chfd:SensorDegradationI }",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "question": "NEG: any Observation asserted to cause an abnormality? (must be empty)",
+      "sparql": "SELECT ?o WHERE { ?o rdf:type chfd:Observation . ?o chfd:causes ?a }",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "question": "NEG: any sensor with no deployment home? (must be empty)",
+      "sparql": "SELECT ?s WHERE { ?s rdf:type chfd:Sensor . FILTER NOT EXISTS { ?s chfd:deployedIn ?h } }",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    }
+  ]
+}

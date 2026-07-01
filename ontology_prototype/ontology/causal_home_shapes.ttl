@@ -1,0 +1,23 @@
+@prefix chfd: <https://w3id.org/chfd#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Every sensor must have at least one location and exactly one home deployment.
+chfd:SensorShape a sh:NodeShape ;
+    sh:targetClass chfd:Sensor ;
+    sh:property [ sh:path chfd:locatedIn ; sh:minCount 1 ;
+                  sh:message "Sensor must have at least one location (locatedIn)." ] ;
+    sh:property [ sh:path chfd:deployedIn ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "Sensor must belong to exactly one home deployment (deployedIn)." ] .
+
+# An intervention must target a cause (it acts on a cause/enabling condition, not the abnormality itself).
+chfd:InterventionShape a sh:NodeShape ;
+    sh:targetClass chfd:Intervention ;
+    sh:property [ sh:path chfd:targetsCause ; sh:minCount 1 ;
+                  sh:message "Intervention must target a Cause (targetsCause), not act on the abnormality directly." ] .
+
+# An observation that indicates an abnormality must not also be asserted to cause it.
+chfd:IndicatesNotCausesShape a sh:NodeShape ;
+    sh:targetClass chfd:Observation ;
+    sh:property [ sh:path chfd:causes ; sh:maxCount 0 ;
+                  sh:message "Observations may indicate but must not causes an abnormality." ] .

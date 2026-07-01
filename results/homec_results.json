@@ -1,0 +1,31 @@
+{
+  "dataset": "HomeC (UMass Smart*)",
+  "n_seconds": 503911,
+  "n_days": 5.8,
+  "n_episodes": 1680,
+  "sampling": "1 Hz aggregated to 5-min episodes",
+  "class_distribution": {
+    "normal": 1162,
+    "standby_phantom": 461,
+    "energy_anomaly": 57
+  },
+  "real_results": {
+    "macro_f1": 0.991,
+    "f1_ci_low": 0.978,
+    "f1_ci_high": 1.0,
+    "brier": 0.002,
+    "brier_uninformed": 0.114,
+    "brier_skill_score": 0.982
+  },
+  "ablation": {
+    "full_f1": 0.991,
+    "no_weather_f1": 0.991,
+    "weather_fusion_gain": 0.0
+  },
+  "limitations": {
+    "single_home": "HomeC is one home; no cross-home LOO-CV possible",
+    "duration": "5.8 days only",
+    "split": "temporal 70/30, not cross-home",
+    "label_source": "physics-grounded (LBNL/DOE/NREL), not expert-annotated"
+  }
+}

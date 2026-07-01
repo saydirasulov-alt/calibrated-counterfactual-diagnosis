@@ -1,0 +1,43 @@
+{
+  "hh101": {
+    "Motion": "M001",
+    "Door": "D002",
+    "Temp": "T003",
+    "Window": "W004",
+    "Cooling": "C005",
+    "Mode": "MD006",
+    "NightDoor": "ND007"
+  },
+  "hh102": {
+    "Motion": "M014",
+    "Door": "DR_7",
+    "Temp": "TMP2",
+    "Cooling": "COOL_A",
+    "Mode": "MODE_2",
+    "NightDoor": "ND_X"
+  },
+  "hh103": {
+    "Motion": "PIR_K",
+    "Door": "door01",
+    "Temp": "temp_lr",
+    "Window": "win_a",
+    "Mode": "opmode",
+    "NightDoor": "ndoor"
+  },
+  "hh104": {
+    "Motion": "mo_22",
+    "Door": "dsen9",
+    "Temp": "th_03",
+    "Window": "wnd7",
+    "Cooling": "cl_2",
+    "Mode": "md_9"
+  },
+  "hh105": {
+    "Motion": "PIR_07",
+    "Temp": "T_88",
+    "Window": "W_88",
+    "Cooling": "COOL_B",
+    "Mode": "MODE_5",
+    "NightDoor": "ND5"
+  }
+}

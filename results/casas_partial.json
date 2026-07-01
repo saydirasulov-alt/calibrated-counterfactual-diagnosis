@@ -1,0 +1,69 @@
+{
+  "negctrl": {
+    "macro_f1": 0.197,
+    "per_class_f1": {
+      "Normal": 0.787,
+      "AbnormalDoorEvent": 0.0,
+      "SensorDegradation": 0.002,
+      "OccupancyModeConflict": 0.0
+    }
+  },
+  "fair_DECONF": {
+    "GBT": {
+      "macro_f1": 0.287,
+      "per_class_f1": {
+        "Normal": 0.777,
+        "AbnormalDoorEvent": 0.0,
+        "SensorDegradation": 0.274,
+        "OccupancyModeConflict": 0.109
+      }
+    },
+    "RandomForest": {
+      "macro_f1": 0.27,
+      "per_class_f1": {
+        "Normal": 0.737,
+        "AbnormalDoorEvent": 0.0,
+        "SensorDegradation": 0.306,
+        "OccupancyModeConflict": 0.041
+      }
+    },
+    "LogisticRegression": {
+      "macro_f1": 0.287,
+      "per_class_f1": {
+        "Normal": 0.549,
+        "AbnormalDoorEvent": 0.0,
+        "SensorDegradation": 0.453,
+        "OccupancyModeConflict": 0.162
+      }
+    }
+  },
+  "fair_FULL": {
+    "GBT": {
+      "macro_f1": 0.702,
+      "per_class_f1": {
+        "Normal": 0.987,
+        "AbnormalDoorEvent": 0.0,
+        "SensorDegradation": 0.978,
+        "OccupancyModeConflict": 0.935
+      }
+    },
+    "RandomForest": {
+      "macro_f1": 0.725,
+      "per_class_f1": {
+        "Normal": 1.0,
+        "AbnormalDoorEvent": 0.0,
+        "SensorDegradation": 1.0,
+        "OccupancyModeConflict": 1.0
+      }
+    },
+    "LogisticRegression": {
+      "macro_f1": 0.691,
+      "per_class_f1": {
+        "Normal": 0.997,
+        "AbnormalDoorEvent": 0.0,
+        "SensorDegradation": 1.0,
+        "OccupancyModeConflict": 0.853
+      }
+    }
+  }
+}

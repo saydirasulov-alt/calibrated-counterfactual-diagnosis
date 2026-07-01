@@ -1,0 +1,82 @@
+{
+ "episodes": 1680,
+ "train": 1176,
+ "test": 504,
+ "seed": 42,
+ "window_s": 300,
+ "features_rule_exposed": [
+  "fridge_mean",
+  "fridge_max",
+  "furnace1_mean",
+  "furnace2_mean",
+  "wine_mean",
+  "office_mean",
+  "micro_mean",
+  "living_mean",
+  "well_mean",
+  "house_mean",
+  "house_max",
+  "house_std",
+  "temp_mean"
+ ],
+ "features_rule_blind": [
+  "fridge_mean",
+  "fridge_max",
+  "furnace1_mean",
+  "furnace2_mean",
+  "micro_mean",
+  "living_mean",
+  "well_mean",
+  "house_std",
+  "temp_mean"
+ ],
+ "dropped": [
+  "house_mean",
+  "house_max",
+  "wine_mean",
+  "office_mean"
+ ],
+ "class_dist_all": {
+  "0": 1287,
+  "1": 344,
+  "2": 49
+ },
+ "class_dist_train": {
+  "0": 806,
+  "1": 325,
+  "2": 45
+ },
+ "class_dist_test": {
+  "0": 481,
+  "1": 19,
+  "2": 4
+ },
+ "rule_exposed": {
+  "macro_f1": 0.963,
+  "ci": [
+   0.833,
+   1.0
+  ]
+ },
+ "rule_blind": {
+  "macro_f1": 0.445,
+  "ci": [
+   0.33,
+   0.585
+  ]
+ },
+ "permuted": {
+  "macro_f1": 0.355,
+  "ci": [
+   0.316,
+   0.407
+  ]
+ },
+ "blind_minus_permuted": {
+  "mean": 0.079,
+  "ci": [
+   -0.061,
+   0.242
+  ]
+ }
+}

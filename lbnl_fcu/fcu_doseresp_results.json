@@ -1,0 +1,50 @@
+{
+ "observed_stuck_temp": {
+  "0": 77.8,
+  "20": 70.13,
+  "50": 69.63,
+  "80": 69.66,
+  "100": 69.67
+ },
+ "predicted_dose_response": {
+  "30": {
+   "0.0": 0.071,
+   "0.2": -0.043,
+   "0.5": -0.082,
+   "0.8": -0.082,
+   "1.0": -0.082
+  },
+  "60": {
+   "0.0": 0.076,
+   "0.2": -0.026,
+   "0.5": -0.194,
+   "0.8": -0.194,
+   "1.0": -0.194
+  }
+ },
+ "recovery": {
+  "30": {
+   "pred_effect_valve0_minus_valve50": 0.153,
+   "ci": [
+    0.143,
+    0.164
+   ],
+   "monotone": true,
+   "observed_level_gap_0_vs_50": 8.17
+  },
+  "60": {
+   "pred_effect_valve0_minus_valve50": 0.27,
+   "ci": [
+    0.258,
+    0.284
+   ],
+   "monotone": true,
+   "observed_level_gap_0_vs_50": 8.17
+  }
+ },
+ "calibration_vs0": {
+  "h": 30,
+  "mae_degF": 1.416,
+  "corr_pred_obs": 0.034
+ }
+}

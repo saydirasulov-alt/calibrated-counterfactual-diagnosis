@@ -1,0 +1,45 @@
+{
+  "XGB-Structured (fused)": {
+    "f1": 0.656,
+    "ci": [
+      0.438,
+      0.778
+    ]
+  },
+  "MLP (tuned, 24 configs)": {
+    "f1": 0.519,
+    "ci": [
+      0.339,
+      0.654
+    ]
+  },
+  "LogReg (tuned)": {
+    "f1": 0.512,
+    "ci": [
+      0.332,
+      0.646
+    ]
+  },
+  "RandomForest (tuned)": {
+    "f1": 0.644,
+    "ci": [
+      0.443,
+      0.757
+    ]
+  },
+  "IsolationForest (unsup, binary)": {
+    "f1": 0.45,
+    "ci": [
+      0.415,
+      0.486
+    ],
+    "note": "binary anomaly vs normal"
+  },
+  "_verdict": {
+    "our_f1": 0.656,
+    "best_baseline": "RandomForest (tuned)",
+    "best_baseline_f1": 0.644,
+    "gap": 0.012,
+    "interpretation": "NARROW: baseline ~= method on real data. PIVOT to counterfactual calibration as the contribution (reviewer was right)."
+  }
+}

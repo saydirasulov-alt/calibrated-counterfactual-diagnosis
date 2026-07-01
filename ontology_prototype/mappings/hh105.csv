@@ -1,0 +1,7 @@
+home_id,raw_sensor_id,sensor_type,room,observed_property,confidence,mapping_source
+hh105,PIR_07,MotionSensor,Kitchen,Occupancy,0.95,rule_based
+hh105,T_88,TemperatureSensor,LivingRoom,TemperatureDelta,0.95,rule_based
+hh105,W_88,Window,LivingRoom,Window,0.95,rule_based
+hh105,COOL_B,HVACDevice,LivingRoom,Cooling,0.95,rule_based
+hh105,MODE_5,ModeController,Home,Mode,0.95,rule_based
+hh105,ND5,DoorSensor,Entry,NightDoor,0.95,rule_based
