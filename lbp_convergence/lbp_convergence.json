@@ -1,0 +1,284 @@
+{
+ "ontology_small_d0.0": {
+  "kind": "ontology",
+  "size": 10,
+  "edges": 17,
+  "damping": 0.0,
+  "conv_frac": 1.0,
+  "median_iters": 55,
+  "oscillatory": 0
+ },
+ "ontology_small_d0.25": {
+  "kind": "ontology",
+  "size": 10,
+  "edges": 17,
+  "damping": 0.25,
+  "conv_frac": 1.0,
+  "median_iters": 52,
+  "oscillatory": 0
+ },
+ "ontology_small_d0.5": {
+  "kind": "ontology",
+  "size": 10,
+  "edges": 17,
+  "damping": 0.5,
+  "conv_frac": 1.0,
+  "median_iters": 62,
+  "oscillatory": 0
+ },
+ "ontology_small_d0.75": {
+  "kind": "ontology",
+  "size": 10,
+  "edges": 17,
+  "damping": 0.75,
+  "conv_frac": 1.0,
+  "median_iters": 98,
+  "oscillatory": 0
+ },
+ "ontology_medium_d0.0": {
+  "kind": "ontology",
+  "size": 30,
+  "edges": 52,
+  "damping": 0.0,
+  "conv_frac": 1.0,
+  "median_iters": 56,
+  "oscillatory": 0
+ },
+ "ontology_medium_d0.25": {
+  "kind": "ontology",
+  "size": 30,
+  "edges": 52,
+  "damping": 0.25,
+  "conv_frac": 1.0,
+  "median_iters": 40,
+  "oscillatory": 0
+ },
+ "ontology_medium_d0.5": {
+  "kind": "ontology",
+  "size": 30,
+  "edges": 52,
+  "damping": 0.5,
+  "conv_frac": 1.0,
+  "median_iters": 52,
+  "oscillatory": 0
+ },
+ "ontology_medium_d0.75": {
+  "kind": "ontology",
+  "size": 30,
+  "edges": 52,
+  "damping": 0.75,
+  "conv_frac": 1.0,
+  "median_iters": 96,
+  "oscillatory": 0
+ },
+ "ontology_large_d0.0": {
+  "kind": "ontology",
+  "size": 60,
+  "edges": 102,
+  "damping": 0.0,
+  "conv_frac": 1.0,
+  "median_iters": 58,
+  "oscillatory": 0
+ },
+ "ontology_large_d0.25": {
+  "kind": "ontology",
+  "size": 60,
+  "edges": 102,
+  "damping": 0.25,
+  "conv_frac": 1.0,
+  "median_iters": 41,
+  "oscillatory": 0
+ },
+ "ontology_large_d0.5": {
+  "kind": "ontology",
+  "size": 60,
+  "edges": 102,
+  "damping": 0.5,
+  "conv_frac": 1.0,
+  "median_iters": 58,
+  "oscillatory": 0
+ },
+ "ontology_large_d0.75": {
+  "kind": "ontology",
+  "size": 60,
+  "edges": 102,
+  "damping": 0.75,
+  "conv_frac": 1.0,
+  "median_iters": 104,
+  "oscillatory": 0
+ },
+ "random_small_d0.0": {
+  "kind": "random",
+  "size": 10,
+  "edges": 16,
+  "damping": 0.0,
+  "conv_frac": 1.0,
+  "median_iters": 33,
+  "oscillatory": 0
+ },
+ "random_small_d0.25": {
+  "kind": "random",
+  "size": 10,
+  "edges": 16,
+  "damping": 0.25,
+  "conv_frac": 1.0,
+  "median_iters": 26,
+  "oscillatory": 0
+ },
+ "random_small_d0.5": {
+  "kind": "random",
+  "size": 10,
+  "edges": 16,
+  "damping": 0.5,
+  "conv_frac": 1.0,
+  "median_iters": 39,
+  "oscillatory": 0
+ },
+ "random_small_d0.75": {
+  "kind": "random",
+  "size": 10,
+  "edges": 16,
+  "damping": 0.75,
+  "conv_frac": 1.0,
+  "median_iters": 75,
+  "oscillatory": 0
+ },
+ "random_medium_d0.0": {
+  "kind": "random",
+  "size": 30,
+  "edges": 48,
+  "damping": 0.0,
+  "conv_frac": 1.0,
+  "median_iters": 27,
+  "oscillatory": 0
+ },
+ "random_medium_d0.25": {
+  "kind": "random",
+  "size": 30,
+  "edges": 48,
+  "damping": 0.25,
+  "conv_frac": 1.0,
+  "median_iters": 24,
+  "oscillatory": 0
+ },
+ "random_medium_d0.5": {
+  "kind": "random",
+  "size": 30,
+  "edges": 48,
+  "damping": 0.5,
+  "conv_frac": 1.0,
+  "median_iters": 36,
+  "oscillatory": 0
+ },
+ "random_medium_d0.75": {
+  "kind": "random",
+  "size": 30,
+  "edges": 48,
+  "damping": 0.75,
+  "conv_frac": 1.0,
+  "median_iters": 68,
+  "oscillatory": 0
+ },
+ "random_large_d0.0": {
+  "kind": "random",
+  "size": 60,
+  "edges": 96,
+  "damping": 0.0,
+  "conv_frac": 1.0,
+  "median_iters": 46,
+  "oscillatory": 0
+ },
+ "random_large_d0.25": {
+  "kind": "random",
+  "size": 60,
+  "edges": 96,
+  "damping": 0.25,
+  "conv_frac": 1.0,
+  "median_iters": 37,
+  "oscillatory": 0
+ },
+ "random_large_d0.5": {
+  "kind": "random",
+  "size": 60,
+  "edges": 96,
+  "damping": 0.5,
+  "conv_frac": 1.0,
+  "median_iters": 51,
+  "oscillatory": 0
+ },
+ "random_large_d0.75": {
+  "kind": "random",
+  "size": 60,
+  "edges": 96,
+  "damping": 0.75,
+  "conv_frac": 1.0,
+  "median_iters": 99,
+  "oscillatory": 0
+ },
+ "coupling_regimes": {
+  "weak_d0.0": {
+   "regime": "weak",
+   "coupling": 0.9,
+   "damping": 0.0,
+   "conv_frac": 1.0,
+   "median_iters": 69,
+   "oscillatory": 0
+  },
+  "weak_d0.25": {
+   "regime": "weak",
+   "coupling": 0.9,
+   "damping": 0.25,
+   "conv_frac": 1.0,
+   "median_iters": 44,
+   "oscillatory": 0
+  },
+  "weak_d0.5": {
+   "regime": "weak",
+   "coupling": 0.9,
+   "damping": 0.5,
+   "conv_frac": 1.0,
+   "median_iters": 58,
+   "oscillatory": 0
+  },
+  "weak_d0.75": {
+   "regime": "weak",
+   "coupling": 0.9,
+   "damping": 0.75,
+   "conv_frac": 1.0,
+   "median_iters": 99,
+   "oscillatory": 0
+  },
+  "strong_d0.0": {
+   "regime": "strong",
+   "coupling": 3.0,
+   "damping": 0.0,
+   "conv_frac": 0.0,
+   "median_iters": null,
+   "oscillatory": 6
+  },
+  "strong_d0.25": {
+   "regime": "strong",
+   "coupling": 3.0,
+   "damping": 0.25,
+   "conv_frac": 0.0,
+   "median_iters": null,
+   "oscillatory": 6
+  },
+  "strong_d0.5": {
+   "regime": "strong",
+   "coupling": 3.0,
+   "damping": 0.5,
+   "conv_frac": 0.0,
+   "median_iters": null,
+   "oscillatory": 6
+  },
+  "strong_d0.75": {
+   "regime": "strong",
+   "coupling": 3.0,
+   "damping": 0.75,
+   "conv_frac": 0.0,
+   "median_iters": null,
+   "oscillatory": 6
+  }
+ }
+}
