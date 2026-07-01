@@ -1,0 +1,39 @@
+{
+ "support": {
+  "faultfree_damper_median": 0.0,
+  "p99": 0.3,
+  "max": 0.3,
+  "frac_gt_0_3": 0.0,
+  "note": "damper never opens beyond 30% in fault-free"
+ },
+ "stress_out_of_support": [
+  "50%",
+  "80%",
+  "100%"
+ ],
+ "observed_dose_response_OA_CFM_mean": {
+  "0": 0.9,
+  "30": 15.4,
+  "50": 47.0,
+  "80": 86.0,
+  "100": 680.3
+ },
+ "observed_dose_response_median": {
+  "0": 0.9,
+  "30": 0.9,
+  "50": 0.9,
+  "80": 0.9,
+  "100": 1.1
+ },
+ "dose_response_note": "monotone in mean but tail-driven (median ~1 CFM at all severities); sharp jump at 100%, not smooth",
+ "model_airflow_effect_30min": {
+  "median": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "p_pos": 0.0
+ },
+ "command_to_position_recovered": false,
+ "interpretation": "positivity/support violation: intervention levels lie outside fault-free support; negative-control replication bounding the valve result"
+}
