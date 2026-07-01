@@ -1,0 +1,99 @@
+{
+ "panelA": {
+  "classes": [
+   "Eating",
+   "Enter_Home",
+   "Leave_Home",
+   "Meal_Preparation",
+   "Wash_Dishes"
+  ],
+  "n_test": 838,
+  "majority": 0.149,
+  "source_only": 0.29,
+  "coral": 0.383,
+  "upper": 0.641,
+  "coral_delta": 0.092,
+  "coral_delta_ci": [
+   0.059,
+   0.127
+  ],
+  "target_only_rf": 0.57,
+  "pooled_rf": 0.478,
+  "pooled_gain": -0.093,
+  "pooled_gain_ci": [
+   -0.117,
+   -0.048
+  ],
+  "target_only_sgd": 0.414,
+  "finetune_sgd": 0.417,
+  "finetune_gain": 0.003,
+  "finetune_gain_ci": [
+   -0.084,
+   0.067
+  ],
+  "perclass_coral": {
+   "Eating": 0.209,
+   "Enter_Home": 0.66,
+   "Leave_Home": 0.165,
+   "Meal_Preparation": 0.88,
+   "Wash_Dishes": 0.0
+  },
+  "perclass_source": {
+   "Eating": 0.202,
+   "Enter_Home": 0.014,
+   "Leave_Home": 0.627,
+   "Meal_Preparation": 0.607,
+   "Wash_Dishes": 0.0
+  }
+ },
+ "panelB": {
+  "classes": [
+   "Bed_to_Toilet",
+   "Eating",
+   "Enter_Home",
+   "Leave_Home",
+   "Meal_Preparation",
+   "Wash_Dishes"
+  ],
+  "n_test": 885,
+  "majority": 0.12,
+  "source_only": 0.381,
+  "coral": 0.381,
+  "upper": 0.687,
+  "coral_delta": -0.001,
+  "coral_delta_ci": [
+   -0.039,
+   0.04
+  ],
+  "target_only_rf": 0.619,
+  "pooled_rf": 0.508,
+  "pooled_gain": -0.111,
+  "pooled_gain_ci": [
+   -0.144,
+   -0.06
+  ],
+  "target_only_sgd": 0.397,
+  "finetune_sgd": 0.453,
+  "finetune_gain": 0.056,
+  "finetune_gain_ci": [
+   -0.025,
+   0.138
+  ],
+  "perclass_coral": {
+   "Bed_to_Toilet": 0.17,
+   "Eating": 0.273,
+   "Enter_Home": 0.495,
+   "Leave_Home": 0.465,
+   "Meal_Preparation": 0.882,
+   "Wash_Dishes": 0.0
+  },
+  "perclass_source": {
+   "Bed_to_Toilet": 0.835,
+   "Eating": 0.177,
+   "Enter_Home": 0.067,
+   "Leave_Home": 0.632,
+   "Meal_Preparation": 0.578,
+   "Wash_Dishes": 0.0
+  }
+ }
+}
