@@ -5,7 +5,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import f1_score
 rng=np.random.default_rng(42)
-allW=pd.read_csv('casas_windows.csv')
+allW=pd.read_csv('results/casas_windows.csv')
 HOMES=sorted(allW.home.unique())
 CLASSES=["Normal","AbnormalDoorEvent","SensorDegradation","OccupancyModeConflict"]
 LOCS=["Bedroom","Kitchen","LivingRoom","Bathroom","WorkArea","OutsideDoor"]
@@ -27,18 +27,18 @@ def loho(cols,fac,permute=False):
 gbt=lambda:HistGradientBoostingClassifier(max_iter=200,learning_rate=0.1,max_depth=6,random_state=42)
 rf =lambda:RandomForestClassifier(n_estimators=120,random_state=42,n_jobs=-1,class_weight="balanced")
 lr =lambda:make_pipeline(StandardScaler(),LogisticRegression(max_iter=1000,class_weight="balanced"))
-res=json.load(open('casas_partial.json')) if __import__('os').path.exists('casas_partial.json') else {}
+res=json.load(open('results/casas_partial.json')) if __import__('os').path.exists('results/casas_partial.json') else {}
 # negative control
 m,pc=loho(FULL,gbt,permute=True); res["negctrl"]={"macro_f1":m,"per_class_f1":pc}
-json.dump(res,open('casas_partial.json','w'),indent=2); print("negctrl",m,pc)
+json.dump(res,open('results/casas_partial.json','w'),indent=2); print("negctrl",m,pc)
 # fair baseline DECONF
 res["fair_DECONF"]={}
 for n,f in [("GBT",gbt),("RandomForest",rf),("LogisticRegression",lr)]:
     m,pc=loho(GENERIC,f); res["fair_DECONF"][n]={"macro_f1":m,"per_class_f1":pc}
-    json.dump(res,open('casas_partial.json','w'),indent=2); print("DECONF",n,m,pc)
+    json.dump(res,open('results/casas_partial.json','w'),indent=2); print("DECONF",n,m,pc)
 # fair baseline FULL
 res["fair_FULL"]={}
 for n,f in [("GBT",gbt),("RandomForest",rf),("LogisticRegression",lr)]:
     m,pc=loho(FULL,f); res["fair_FULL"][n]={"macro_f1":m,"per_class_f1":pc}
-    json.dump(res,open('casas_partial.json','w'),indent=2); print("FULL",n,m,pc)
+    json.dump(res,open('results/casas_partial.json','w'),indent=2); print("FULL",n,m,pc)
 print("DONE")

@@ -1,0 +1,56 @@
+{
+  "within": {
+    "n_train": 35000,
+    "n_test": 35000,
+    "models": {
+      "GBT": {
+        "macro_f1": 0.84,
+        "accuracy": 0.837,
+        "ece": 0.029,
+        "brier": 0.212
+      },
+      "RF": {
+        "macro_f1": 0.828,
+        "accuracy": 0.819,
+        "ece": 0.152,
+        "brier": 0.304
+      }
+    }
+  },
+  "scenario": {
+    "n_train": 35000,
+    "n_test": 35000,
+    "models": {
+      "GBT": {
+        "macro_f1": 0.332,
+        "accuracy": 0.415,
+        "ece": 0.372,
+        "brier": 0.916
+      },
+      "RF": {
+        "macro_f1": 0.348,
+        "accuracy": 0.41,
+        "ece": 0.142,
+        "brier": 0.797
+      }
+    }
+  },
+  "severity": {
+    "n_train": 35000,
+    "n_test": 35000,
+    "models": {
+      "GBT": {
+        "macro_f1": 0.841,
+        "accuracy": 0.837,
+        "ece": 0.026,
+        "brier": 0.211
+      },
+      "RF": {
+        "macro_f1": 0.782,
+        "accuracy": 0.776,
+        "ece": 0.117,
+        "brier": 0.3
+      }
+    }
+  }
+}

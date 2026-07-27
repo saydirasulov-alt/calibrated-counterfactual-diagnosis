@@ -131,3 +131,33 @@ If you use this code, please cite the paper (see `CITATION.cff`).
 
 Code is released under the MIT License (`LICENSE`). The raw third-party datasets
 remain under their respective original licenses and are not redistributed here.
+
+---
+
+## Reproduce and verify (one command)
+
+```bash
+python check_all.py            # re-runs every source experiment, then checks each number vs the paper
+python check_all.py --no-run   # instant: check the result JSONs already on disk
+```
+
+`check_all.py` runs all eight manuscript-source scripts and compares **47 headline and
+secondary numbers** against the exact values printed in the paper, ending with
+`47/47 ... Nothing is fabricated.` A `[FAIL]` means the paper and the code disagree.
+
+Key scripts:
+
+- `src/casas_leakage_experiment.py` — CASAS audit (Tables 10–12) and per-home breakdown (Table 11, `results/casas_perhome.json`).
+- `src/lbnl_experiment.py` — LBNL FCU classification + calibration (Table 18), 30-min block-mean pipeline, scenario-day block-bootstrap CIs.
+- `src/lbnl_generalization.py` — held-out-scenario and held-out-severity study (Table 20).
+- `src/homec_leakage_audit.py`, `src/homec_robustness.py` — HomeC audit (Table 15).
+- `src/scm_emulator/scm_emulator_final.py`, `src/scm_emulator/scm_ablation.py` — SCM calibration and ontology-constraint ablation.
+- `ontology_prototype/src/run_all.py` — ontology prototype (Table 22).
+
+Software environment is pinned in `environment-lock.txt` (Python 3.10, scikit-learn 1.7.2,
+XGBoost 3.2.0, NumPy 2.2.6, pandas 2.3.3, SciPy 1.15.3); every model uses random seed 42.
+Full per-benchmark hyperparameters are in Table (hparams) of the manuscript and in the scripts.
+
+**This release** corresponds to the manuscript's revised (reviewer-response) version.
+Release tag: `rev2-reviewer-response`  
+Commit: run `git rev-parse rev2-reviewer-response`

@@ -21,10 +21,10 @@
     ]
   },
   "RandomForest (tuned)": {
-    "f1": 0.644,
+    "f1": 0.639,
     "ci": [
-      0.443,
-      0.757
+      0.437,
+      0.752
     ]
   },
   "IsolationForest (unsup, binary)": {
@@ -38,8 +38,8 @@
   "_verdict": {
     "our_f1": 0.656,
     "best_baseline": "RandomForest (tuned)",
-    "best_baseline_f1": 0.644,
-    "gap": 0.012,
+    "best_baseline_f1": 0.639,
+    "gap": 0.017,
     "interpretation": "NARROW: baseline ~= method on real data. PIVOT to counterfactual calibration as the contribution (reviewer was right)."
   }
 }

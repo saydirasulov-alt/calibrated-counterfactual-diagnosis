@@ -1,3 +1,4 @@
+import os
 """
 HomeC baseline comparison under LEAKAGE-CONTROLLED regime.
 
@@ -189,6 +190,7 @@ results['_verdict'] = {
     'interpretation': verdict,
 }
 
-with open('homec_baseline_comparison.json','w') as f:
+os.makedirs("results", exist_ok=True)
+with open('results/homec_baseline_comparison.json','w') as f:
     json.dump(results, f, indent=2)
 print("\nSaved homec_baseline_comparison.json")

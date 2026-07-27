@@ -6,7 +6,7 @@ plt.rcParams.update({"font.family":"serif"})
 SLATE="#264653"; ORANGE="#E76F51"; GOLD="#D9A406"; TEAL="#2A9D8F"; PURPLE="#6A4C93"
 F_TOP="#E3E9EB"; F_RED="#FBEDE6"; F_YEL="#FCF4DA"; F_TEAL="#E1F0EC"; F_PUR="#ECE6F3"
 
-fig,ax=plt.subplots(figsize=(12.4,8.6)); ax.set_xlim(0,100); ax.set_ylim(0,100); ax.axis("off")
+fig,ax=plt.subplots(figsize=(12.4,8.6)); ax.set_xlim(0,100); ax.set_ylim(0,90); ax.axis("off")
 
 def box(x,y,w,h,fc,ec,lw=1.6,rs=1.6):
     ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle=f"round,pad=0,rounding_size={rs}",
@@ -15,11 +15,7 @@ def arrow(x,y0,y1,color):
     ax.add_patch(FancyArrowPatch((x,y0),(x,y1),arrowstyle="-|>",mutation_scale=18,
                  lw=2.2,color=color,shrinkA=0,shrinkB=0))
 
-# ---- Title ----
-ax.text(50,97,"Three-layer ontology-guided information-fusion framework",
-        ha="center",va="center",fontsize=15,fontweight="bold",color=SLATE)
-ax.text(50,93,"for cross-home IoT anomaly diagnosis",
-        ha="center",va="center",fontsize=15,fontweight="bold",color=SLATE)
+# ---- (in-figure title removed; the LaTeX caption is the sole title) ----
 
 LX=3.0; W=80.0; CX=LX+W/2     # boxes span 3..83
 oX=85.0; oW=12.0              # ontology box 85..97
@@ -40,7 +36,7 @@ ax.text(CX,70.9,r"home-specific mapping  $\varphi_h$ : raw sensor IDs  $\rightar
         ha="center",va="center",fontsize=10.6,color=SLATE)
 ax.text(CX,68.1,r"semantic discretization: inter-event gap, occupancy, $\Delta T = T_{room}-T_{set}$",
         ha="center",va="center",fontsize=10.6,color=SLATE)
-ax.text(CX,65.4,r"feature vector  $f_j \in \mathbb{R}^{d}$   ($d = 23$–41)",
+ax.text(CX,65.4,r"feature vector  $f_j \in \mathbb{R}^{d}$",
         ha="center",va="center",fontsize=10.6,color=SLATE)
 arrow(CX,63.8,60.4,ORANGE)
 
@@ -81,7 +77,7 @@ box(oX,30.4,oW,46.4,F_PUR,PURPLE)
 ax.text(oX+oW/2,53.6,"Causal Home Ontology",ha="center",va="center",rotation=90,
         fontsize=13,fontweight="bold",color=PURPLE)
 for yc in (70.4,53.6,36.8):
-    ax.add_patch(FancyArrowPatch((oX,yc),(LX+W+0.4,yc),arrowstyle="-|>",mutation_scale=13,
+    ax.add_patch(FancyArrowPatch((oX,yc),(LX+W-9,yc),arrowstyle="-|>",mutation_scale=16,
                  lw=1.5,color=PURPLE,linestyle=(0,(4,2))))
 
 plt.savefig("figure1_architecture.pdf",bbox_inches="tight")

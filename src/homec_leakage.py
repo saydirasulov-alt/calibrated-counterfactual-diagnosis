@@ -1,3 +1,4 @@
+import os
 """
 HomeC leakage-CONTROLLED real-data experiment (honest version).
 
@@ -129,6 +130,7 @@ results = {
     'leakage_premium_f1': round(r_leak['f1']-r_ctrl['f1'],3),
     'retention_pct': round(100*retention,1),
 }
-with open('homec_leakage_controlled.json','w') as f:
+os.makedirs("results", exist_ok=True)
+with open('results/homec_leakage_controlled.json','w') as f:
     json.dump(results, f, indent=2)
 print("\nSaved homec_leakage_controlled.json")

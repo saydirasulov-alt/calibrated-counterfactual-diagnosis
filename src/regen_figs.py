@@ -46,17 +46,19 @@ plt.tight_layout();plt.savefig(f"{A.out}/figure4_theorem_verification.pdf",bbox_
 # ---- FIGURE 6: LBNL (from fcu_results.json + reliability_compare.json) ----
 rel=json.load(open(os.path.join(A.results,"reliability_compare.json")))
 g=np.array(rel["GBT (ours, gradient-boosted trees)"]);r=np.array(rel["RandomForest"])
-pf=json.load(open(os.path.join(A.results,"fcu_results.json")))["results"]["GBT (ours, gradient-boosted trees)"]["per_class_f1"]
+_res=json.load(open(os.path.join(A.results,"fcu_results.json")))["results"]
+_gbt=_res["GBT (ours, gradient-boosted trees)"];_rf=_res["RandomForest"]
+pf=_gbt["per_class_f1"];gece=_gbt["ece"];rece=_rf["ece"];gmac=_gbt["macro_f1"]
 fig,(a,b)=plt.subplots(1,2,figsize=(11,4.4))
 a.plot([0,1],[0,1],ls="--",color=SLATE,lw=1.2,label="perfect calibration")
-a.plot(g[:,0],g[:,1],"-o",color=TEAL,lw=2,ms=6,label="Gradient-boosted (ours)  ECE = 0.019")
-a.plot(r[:,0],r[:,1],"-s",color=ORANGE,lw=2,ms=6,label="Random forest  ECE = 0.183")
+a.plot(g[:,0],g[:,1],"-o",color=TEAL,lw=2,ms=6,label=f"Gradient-boosted (ours)  ECE = {gece:.3f}")
+a.plot(r[:,0],r[:,1],"-s",color=ORANGE,lw=2,ms=6,label=f"Random forest  ECE = {rece:.3f}")
 a.set_xlabel("Mean predicted confidence");a.set_ylabel("Empirical accuracy");a.set_xlim(0,1);a.set_ylim(0,1);a.legend(fontsize=8.6,frameon=False,loc="upper left");ds(a)
 a.set_title("(a) Reliability diagram (simulation ground-truth)")
 items=sorted(pf.items(),key=lambda kv:kv[1]);names=[k for k,_ in items];fvals=[v for _,v in items]
 b.barh(range(len(names)),fvals,color=TEAL,edgecolor=SLATE,lw=.8,height=.7)
 for i,v in enumerate(fvals):b.text(v+0.01,i,f"{v:.3f}",va="center",fontsize=9)
-b.axvline(0.840,color=ORANGE,ls=(0,(3,2)),lw=1.3);b.text(0.840,len(names)-0.4,"macro 0.840",color=ORANGE,fontsize=8.6,ha="center")
+b.axvline(gmac,color=ORANGE,ls=(0,(3,2)),lw=1.3);b.text(gmac,len(names)-0.4,f"macro {gmac:.3f}",color=ORANGE,fontsize=8.6,ha="center")
 b.set_yticks(range(len(names)));b.set_yticklabels(names,fontsize=9.4);b.set_xlim(0,1.12);b.set_xlabel("Per-fault F1 (gradient-boosted, ours)");ds(b)
 b.set_title("(b) Per-fault diagnosis F1")
 plt.tight_layout();plt.savefig(f"{A.out}/figure6_lbnl_calibration.pdf",bbox_inches="tight");plt.close()

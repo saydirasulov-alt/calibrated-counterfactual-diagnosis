@@ -1,3 +1,4 @@
+import os
 import numpy as np, pandas as pd, json, warnings; warnings.filterwarnings("ignore")
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.preprocessing import StandardScaler
@@ -56,4 +57,4 @@ out=dict(episodes=n,train=split,test=n-split,seed=SEED,window_s=WINDOW,
     permuted=dict(macro_f1=round(mp,3),ci=[round(cip[0],3),round(cip[1],3)]),
     blind_minus_permuted=dict(mean=round(gap_mean,3),ci=[round(gap_ci[0],3),round(gap_ci[1],3)]))
 print(json.dumps(out,indent=1))
-json.dump(out,open("homec_audit_results.json","w"),indent=1)
+os.makedirs("results", exist_ok=True); json.dump(out,open("results/homec_audit_results.json","w"),indent=1)

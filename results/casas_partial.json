@@ -28,12 +28,12 @@
       }
     },
     "LogisticRegression": {
-      "macro_f1": 0.287,
+      "macro_f1": 0.288,
       "per_class_f1": {
-        "Normal": 0.549,
+        "Normal": 0.55,
         "AbnormalDoorEvent": 0.0,
         "SensorDegradation": 0.453,
-        "OccupancyModeConflict": 0.162
+        "OccupancyModeConflict": 0.163
       }
     }
   },

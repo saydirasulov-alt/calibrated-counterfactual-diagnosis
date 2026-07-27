@@ -10,97 +10,129 @@
     "ValveLeak",
     "ValveStuck"
   ],
-  "protocol": "temporal 70/30 split per scenario (leakage-controlled), 30-min resolution, 1 year",
+  "protocol": "temporal 70/30 split per scenario (leakage-controlled), 30-min block-mean resolution, 1 year",
   "n_train_balanced": 35000,
   "n_test": 78840,
   "n_features": 36,
   "results": {
     "GBT (ours, gradient-boosted trees)": {
-      "macro_f1": 0.84,
-      "accuracy": 0.861,
-      "brier": 0.182,
-      "ece": 0.019,
+      "macro_f1": 0.862,
+      "accuracy": 0.875,
+      "brier": 0.161,
+      "ece": 0.026,
       "per_class_f1": {
-        "AirflowRestriction": 0.738,
-        "DamperStuck": 0.886,
-        "FaultFree": 0.817,
-        "Fouling": 0.644,
+        "AirflowRestriction": 0.756,
+        "DamperStuck": 0.893,
+        "FaultFree": 0.919,
+        "Fouling": 0.665,
         "SensorBias": 0.998,
         "ValveLeak": 1.0,
-        "ValveStuck": 0.797
+        "ValveStuck": 0.804
       }
     },
     "RandomForest": {
-      "macro_f1": 0.825,
-      "accuracy": 0.829,
-      "brier": 0.316,
-      "ece": 0.183,
+      "macro_f1": 0.846,
+      "accuracy": 0.847,
+      "brier": 0.274,
+      "ece": 0.159,
       "per_class_f1": {
-        "AirflowRestriction": 0.696,
-        "DamperStuck": 0.889,
-        "FaultFree": 0.83,
-        "Fouling": 0.623,
-        "SensorBias": 0.929,
-        "ValveLeak": 0.999,
-        "ValveStuck": 0.806
+        "AirflowRestriction": 0.71,
+        "DamperStuck": 0.891,
+        "FaultFree": 0.93,
+        "Fouling": 0.646,
+        "SensorBias": 0.935,
+        "ValveLeak": 1.0,
+        "ValveStuck": 0.811
       }
     },
     "LogisticRegression": {
-      "macro_f1": 0.545,
-      "accuracy": 0.535,
-      "brier": 0.504,
+      "macro_f1": 0.548,
+      "accuracy": 0.539,
+      "brier": 0.502,
       "ece": 0.043,
       "per_class_f1": {
-        "AirflowRestriction": 0.513,
-        "DamperStuck": 0.822,
+        "AirflowRestriction": 0.519,
+        "DamperStuck": 0.821,
         "FaultFree": 0.179,
         "Fouling": 0.267,
-        "SensorBias": 0.309,
+        "SensorBias": 0.321,
         "ValveLeak": 0.998,
         "ValveStuck": 0.729
       }
     }
   },
+  "bootstrap_ci": {
+    "GBT_ECE": [
+      0.019,
+      0.032
+    ],
+    "RF_ECE": [
+      0.148,
+      0.17
+    ],
+    "GBT_macroF1": [
+      0.85,
+      0.873
+    ],
+    "RF_macroF1": [
+      0.834,
+      0.858
+    ],
+    "ECE_gap_RF_minus_GBT": {
+      "mean": 0.134,
+      "ci": [
+        0.119,
+        0.148
+      ]
+    },
+    "F1_gap_GBT_minus_RF": {
+      "mean": 0.016,
+      "ci": [
+        0.009,
+        0.023
+      ]
+    }
+  },
   "reliability_GBT": [
     [
-      0.2852,
-      0.338,
-      71
+      0.284,
+      0.08,
+      25
     ],
     [
-      0.3649,
-      0.3491,
-      1968
+      0.3685,
+      0.3515,
+      973
     ],
     [
-      0.4532,
-      0.4333,
-      4960
+      0.4574,
+      0.4114,
+      3605
     ],
     [
-      0.5487,
-      0.4936,
-      5346
+      0.5481,
+      0.471,
+      5026
     ],
     [
-      0.6476,
-      0.537,
-      4093
+      0.649,
+      0.5355,
+      4073
     ],
     [
-      0.7499,
-      0.6711,
-      3576
+      0.7483,
+      0.6114,
+      3312
     ],
     [
-      0.8513,
-      0.814,
-      3947
+      0.8529,
+      0.7406,
+      3334
     ],
     [
-      0.9934,
-      0.9945,
-      54879
+      0.9943,
+      0.9942,
+      58492
     ]
   ]
 }

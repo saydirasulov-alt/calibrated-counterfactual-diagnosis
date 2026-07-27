@@ -4,20 +4,20 @@
     "brier": 0.15765067390589246,
     "inadmissible_rate": 0.0,
     "diag_macroF1": 0.8308900764230606,
-    "runtime_ms": 0.012752743620009563
+    "runtime_ms": 0.0032689457435535808
   },
   "no_ontology_fg": {
     "cf": 0.7697824527850825,
     "brier": 0.15765067390589246,
     "inadmissible_rate": 0.0,
     "diag_macroF1": 0.8308900764230606,
-    "runtime_ms": 0.012889878475691695
+    "runtime_ms": 0.0031761654316239058
   },
   "flat_classifier": {
     "cf": 0.6853932584269663,
     "brier": null,
-    "inadmissible_rate": 0.15634711929237388,
+    "inadmissible_rate": 0.20129093951709298,
     "diag_macroF1": 0.5581313946896118,
-    "runtime_ms": 0.020805626088798317
+    "runtime_ms": 0.0024333971051822972
   }
 }

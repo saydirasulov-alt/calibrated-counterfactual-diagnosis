@@ -10,3 +10,12 @@ env/
 /tmp/
 data/raw/
 *.h5
+
+# raw third-party datasets and caches (users download these themselves; see Data Availability)
+data/
+HomeC.csv
+*.pkl
+# stray duplicate result files at repo root (canonical copies live in results/)
+/homec_audit_results.json
+/homec_results.json
+/homec_robust_results.json

@@ -2,66 +2,54 @@
  "n_test": 78840,
  "n_blocks": 1650,
  "bootstrap_unit": "scenario-day block",
+ "provenance": "regenerated from src/lbnl_experiment.py (30-min block-mean pipeline, seed 42); supersedes earlier decimation-era values (0.025/0.171)",
  "GBT": {
   "macroF1": 0.862,
   "macroF1_ci": [
-   0.851,
-   0.872
+   0.85,
+   0.873
   ],
-  "ece": 0.025,
+  "ece": 0.026,
   "ece_ci": [
    0.019,
    0.032
   ],
   "perclass_F1": {
-   "AirflowRestriction": 0.754,
-   "DamperStuck": 0.899,
-   "FaultFree": 0.92,
-   "Fouling": 0.662,
+   "AirflowRestriction": 0.756,
+   "DamperStuck": 0.893,
+   "FaultFree": 0.919,
+   "Fouling": 0.665,
    "SensorBias": 0.998,
    "ValveLeak": 1.0,
-   "ValveStuck": 0.799
+   "ValveStuck": 0.804
   },
   "brier": 0.161
  },
  "RF": {
-  "macroF1": 0.85,
+  "macroF1": 0.846,
   "macroF1_ci": [
-   0.839,
-   0.862
+   0.834,
+   0.858
   ],
-  "ece": 0.171,
+  "ece": 0.159,
   "ece_ci": [
-   0.159,
-   0.182
+   0.148,
+   0.17
   ],
   "brier": 0.274
  },
- "f1_gap_gbt_minus_rf": 0.012,
- "f1_gap_ci": [
-  0.005,
-  0.019
- ],
- "ece_gap_rf_minus_gbt": 0.145,
- "ece_gap_ci": [
-  0.128,
-  0.16
- ],
- "LogReg": {
-  "macroF1": 0.546,
-  "acc": 0.537,
-  "brier": 0.502,
-  "ece": 0.044
+ "f1_gap_gbt_minus_rf": {
+  "mean": 0.016,
+  "ci": [
+   0.009,
+   0.023
+  ]
  },
- "ece_method": {
-  "bins": 15,
-  "type": "equal-width max-confidence",
-  "multiclass": "top-label",
-  "calibration_applied": false,
-  "empty_bin": "skipped",
-  "bootstrap_unit": "scenario-day block",
-  "seed": 42,
-  "n_bootstrap": 500
- },
- "provenance_note": "Earlier manuscript version reported ECE 0.019 (GBT) and 0.183 (RF); a clean rerun with the released 30-min preprocessing and exact documented model configs gives 0.025 and 0.171. All values updated to the rerun; the same predictions are used for block-bootstrap CIs."
+ "ece_gap_rf_minus_gbt": {
+  "mean": 0.134,
+  "ci": [
+   0.119,
+   0.148
+  ]
+ }
 }

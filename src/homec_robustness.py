@@ -1,9 +1,32 @@
-import numpy as np, pandas as pd, json, warnings; warnings.filterwarnings("ignore")
+import os, numpy as np, pandas as pd, json, warnings; warnings.filterwarnings("ignore")
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import f1_score
 import xgboost as xgb
-agg=pd.read_pickle("agg.pkl"); n=len(agg); split=int(0.7*n)
+# Episode aggregation built from the raw CSV with exactly the same rules as
+# homec_leakage_audit.py. Cached to agg.pkl so repeated runs are fast; delete the
+# cache to force a rebuild.
+WINDOW=300; _CACHE="agg.pkl"
+if os.path.exists(_CACHE):
+    agg=pd.read_pickle(_CACHE)
+else:
+    _df=pd.read_csv("HomeC.csv",low_memory=False); _df.columns=[c.strip() for c in _df.columns]
+    _df['time']=pd.to_numeric(_df['time'],errors='coerce')
+    for _c in ['Fridge','Furnace 1','Furnace 2','Wine cellar','Home office','Microwave','Living room','Well','Garage door','Barn','Dishwasher']:
+        _df[_c+' [kW]']=pd.to_numeric(_df.get(_c+' [kW]',0),errors='coerce').fillna(0)
+    _df['House overall [kW]']=pd.to_numeric(_df['House overall [kW]'],errors='coerce').fillna(0)
+    _df['temperature']=pd.to_numeric(_df['temperature'],errors='coerce').ffill()
+    _df['episode']=(_df['time']-_df['time'].min())//WINDOW
+    agg=_df.groupby('episode').agg(
+     fridge_mean=('Fridge [kW]','mean'),fridge_max=('Fridge [kW]','max'),
+     furnace1_mean=('Furnace 1 [kW]','mean'),furnace2_mean=('Furnace 2 [kW]','mean'),
+     wine_mean=('Wine cellar [kW]','mean'),office_mean=('Home office [kW]','mean'),
+     micro_mean=('Microwave [kW]','mean'),living_mean=('Living room [kW]','mean'),
+     well_mean=('Well [kW]','mean'),house_mean=('House overall [kW]','mean'),
+     house_max=('House overall [kW]','max'),house_std=('House overall [kW]','std'),
+     temp_mean=('temperature','mean')).fillna(0)
+    agg.to_pickle(_CACHE)
+n=len(agg); split=int(0.7*n)
 FEAT=list(agg.columns); RULE=['house_mean','house_max','wine_mean','office_mean']; BLIND=[c for c in FEAT if c not in RULE]
 LBNL_STANDBY=0.005
 def phys_labels():
@@ -48,4 +71,4 @@ arb=dict(prevalence={int(k):round(float(v),3) for k,v in enumerate(np.bincount(y
          permuted=round(run(FEAT,42,"hgb",yv=ya,perm=True),3))
 out=dict(n=n,test=n-split,seeds=len(SEEDS),class_prevalence={int(k):round(float(v),3) for k,v in enumerate(prev)},
          per_model=res, gap_bootstrap_ci_seed42=boot_ci, arbitrary_proxy=arb)
-print(json.dumps(out,indent=1)); json.dump(out,open("homec_robust_results.json","w"),indent=1)
+os.makedirs("results", exist_ok=True); print(json.dumps(out,indent=1)); json.dump(out,open("results/homec_robust_results.json","w"),indent=1)
