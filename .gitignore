@@ -19,3 +19,7 @@ HomeC.csv
 /homec_audit_results.json
 /homec_results.json
 /homec_robust_results.json
+
+# figure build artifacts / stray recompute outputs
+figure7_leakage_preview.png
+results/casas_3class_recompute.json
